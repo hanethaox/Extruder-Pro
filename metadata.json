@@ -1,0 +1,5 @@
+{
+  "name": "Blender Script Architect",
+  "description": "A powerful tool to generate custom Blender Python scripts for advanced modeling workflows, specifically designed for face boundary extrusion and baseline alignment.",
+  "requestFramePermissions": []
+}
